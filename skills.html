@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skills — Pietro Cammise</title>
+  <meta name="description" content="Competenze di Pietro Cammise: Java, Spring Boot, Spring AI, RAG, SQL, Power BI, Microsoft Fabric, Python, Docker, n8n.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="prompt">~/</span><span class="nav-name">pietro-cammise</span><span class="cursor-blink">▋</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">home</a></li>
+      <li><a href="about.html">about</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="skills.html" class="active">skills</a></li>
+      <li><a href="contact.html">contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <span class="page-tag">04 / skills</span>
+      <h1>Competenze<span class="accent">.</span></h1>
+    </div>
+
+    <div class="skills-layout">
+
+      <div class="skills-col">
+        <h2 class="skills-category">☕ Java &amp; Web</h2>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Java 21 · Maven · JUnit</span><span class="sb-pct">65%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="65"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Spring Boot · Spring Security</span><span class="sb-pct">60%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="60"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>React · TypeScript</span><span class="sb-pct">50%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="50"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Docker · Compose</span><span class="sb-pct">64%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="64"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>GitHub Actions (CI/CD)</span><span class="sb-pct">60%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="60"></div></div>
+        </div>
+      </div>
+
+      <div class="skills-col">
+        <h2 class="skills-category">🤖 AI applicata</h2>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Claude Code</span><span class="sb-pct">82%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="82"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Spring AI · tool calling</span><span class="sb-pct">60%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="60"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>RAG · pgvector · Qdrant</span><span class="sb-pct">60%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="60"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>LangChain</span><span class="sb-pct">65%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="65"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Prompt engineering</span><span class="sb-pct">75%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="75"></div></div>
+        </div>
+      </div>
+
+      <div class="skills-col">
+        <h2 class="skills-category">📊 Data &amp; BI</h2>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Python (pandas, numpy)</span><span class="sb-pct">78%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="78"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>SQL (MySQL, PostgreSQL, SQL Server)</span><span class="sb-pct">74%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="74"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Power BI · DAX</span><span class="sb-pct">70%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="70"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>Microsoft Fabric · PySpark</span><span class="sb-pct">55%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="55"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="sb-header"><span>n8n · automazioni</span><span class="sb-pct">65%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="65"></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CERTIFICAZIONI -->
+    <div class="certifications">
+      <h2>Certificazioni</h2>
+      <div class="cert-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon">📊</div>
+          <div class="cert-info">
+            <strong>Power BI</strong>
+            <span>Certificato Coursera</span>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <div class="cert-info">
+            <strong>Autodesk Certified User</strong>
+            <span>AutoCAD · Revit · Fusion 360 — 2023</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PROGETTI PUBBLICATI -->
+    <div class="certifications">
+      <h2>Progetti pubblicati</h2>
+      <div class="cert-grid">
+
+        <div class="cert-card">
+          <div class="cert-icon">💻</div>
+          <div class="cert-info">
+            <strong>CV interattivo online</strong>
+            <span>Pubblicato su GitHub Pages — auticad.github.io</span>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon">📦</div>
+          <div class="cert-info">
+            <strong>Repository pubblici</strong>
+            <span>39 repository su github.com/Auticad</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

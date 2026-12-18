@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Pietro Cammise</title>
+  <meta name="description" content="Progetti di Pietro Cammise su GitHub: applicazioni Java/Spring Boot con Spring AI e RAG, Power BI, Microsoft Fabric, PWA e analisi dati con Python.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="prompt">~/</span><span class="nav-name">pietro-cammise</span><span class="cursor-blink">▋</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">home</a></li>
+      <li><a href="about.html">about</a></li>
+      <li><a href="projects.html" class="active">projects</a></li>
+      <li><a href="skills.html">skills</a></li>
+      <li><a href="contact.html">contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </nav>
+
+  <main class="page-main">
+    <div class="page-header">
+      <span class="page-tag">03 / projects</span>
+      <h1>Progetti<span class="accent">.</span></h1>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Tutti</button>
+      <button class="filter-btn" data-filter="java">Java</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="data">Data / BI</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card featured" data-category="java ai data web">
+        <div class="project-header">
+          <span class="project-tag featured-tag">★ Featured · Full-stack · BI</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>retail-analytics-omnichannel</h2>
+        <p>Analisi delle vendite di una rete di negozi con canale online. API REST Spring Boot documentate, due front-end (Thymeleaf e React), modello a stella per Power BI aggiornato ogni sera da n8n, assistente KPI con Spring AI e tool calling in sola lettura, previsioni a 28 giorni con TensorFlow Serving e terminale POS simulato. Pubblicata con Docker Compose su VPS.</p>
+        <div class="project-stack">
+          <span>Java 21</span><span>Spring Boot 4</span><span>MySQL</span><span>React / TS</span><span>Power BI</span><span>Spring AI</span><span>n8n</span><span>Docker</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/retail-analytics-omnichannel" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/retail-analytics-omnichannel/" target="_blank" rel="noopener" class="proj-link">→ Sito</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="java ai web">
+        <div class="project-header">
+          <span class="project-tag">Full-stack · AI</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>JobFinder</h2>
+        <p>Portale personale di ricerca lavoro: annunci da più fonti ordinati con un punteggio da 0 a 100 spiegato criterio per criterio, bacheca Kanban delle candidature, 155 domande per allenarsi ai colloqui. IA facoltativa (Claude o OpenAI) per lettere e CV adattati all&#x27;annuncio.</p>
+        <div class="project-stack">
+          <span>Java</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span><span>Claude / OpenAI</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/JobFinder" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/JobFinder/" target="_blank" rel="noopener" class="proj-link">→ Sito</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="java ai">
+        <div class="project-header">
+          <span class="project-tag">RAG</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>embedding</h2>
+        <p>Pipeline RAG didattica in locale: anteprima dei costi, chunking ed embedding in streaming, chat con citazioni delle fonti e mappa 3D dei chunk. Confronta pgvector e Qdrant e misura il recupero (Hit@k, MRR) e la latenza.</p>
+        <div class="project-stack">
+          <span>Spring Boot</span><span>pgvector</span><span>Qdrant</span><span>React</span><span>Three.js</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/embedding" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/embedding/" target="_blank" rel="noopener" class="proj-link">→ Sito</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="java ai data">
+        <div class="project-header">
+          <span class="project-tag">AI · Retail</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>retail-insight-api</h2>
+        <p>29 funzioni di analisi retail (KPI, confronto LFL, promozioni, soglia di riordino) protette da Spring Security, e un chatbot Spring AI che risponde solo sul contenuto del database tramite un utente a sola lettura. 177 test unitari e 47 di integrazione.</p>
+        <div class="project-stack">
+          <span>Spring Boot 4</span><span>Spring AI</span><span>PostgreSQL</span><span>pgvector</span><span>React</span><span>Tabler</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/retail-insight-api" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/retail-insight-api/" target="_blank" rel="noopener" class="proj-link">→ Sito</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="java ai web">
+        <div class="project-header">
+          <span class="project-tag">Full-stack · AI</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>ikary-ricette</h2>
+        <p>Ricettario full-stack con 57 ricette e un chatbot vincolato al catalogo (tool calling in sola lettura, memoria di conversazione, limiti di spesa). Login con ruoli e CSRF, due database MySQL con failover in lettura, avvio con un solo comando Docker.</p>
+        <div class="project-stack">
+          <span>Spring Boot 4</span><span>Spring Security</span><span>Spring AI</span><span>React 19 / TS</span><span>MySQL 9</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/ikary-ricette" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/ikary-ricette/" target="_blank" rel="noopener" class="proj-link">→ Sito</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="java ai web">
+        <div class="project-header">
+          <span class="project-tag">AI · Voce</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>teach-english</h2>
+        <p>Tutor di inglese a voce: domande, correzioni spiegate in italiano, suggerimenti e riepilogo della lezione in Markdown; comprensione di testi anche da foto. Riconoscimento e sintesi vocale del browser; demo statica con API simulata.</p>
+        <div class="project-stack">
+          <span>Spring Boot 4</span><span>Spring AI</span><span>React 19</span><span>PostgreSQL</span><span>Web Speech API</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/teach-english" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/teach-english/" target="_blank" rel="noopener" class="proj-link">→ Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="data web">
+        <div class="project-header">
+          <span class="project-tag">PWA · Data</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>kpi-in-tasca</h2>
+        <p>Dashboard vendite per negozio installabile come PWA e consultabile senza rete. Pipeline MySQL → file → snapshot JSON con totali riconciliati a ogni passaggio, indicatore dell&#x27;età dei dati e test con rete spenta.</p>
+        <div class="project-stack">
+          <span>React</span><span>TypeScript</span><span>PWA</span><span>DuckDB</span><span>Python</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/kpi-in-tasca" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+          <a href="https://auticad.github.io/kpi-in-tasca/" target="_blank" rel="noopener" class="proj-link">→ Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="data">
+        <div class="project-header">
+          <span class="project-tag">Data Engineering</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>wind-power-analytics-fabric</h2>
+        <p>Pipeline end-to-end su Microsoft Fabric con architettura Medallion (Bronze, Silver, Gold): notebook PySpark, star schema in Delta Lake e report Power BI sulla produzione di un parco eolico.</p>
+        <div class="project-stack">
+          <span>Microsoft Fabric</span><span>PySpark</span><span>Delta Lake</span><span>Power BI</span><span>DAX</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/wind-power-analytics-fabric" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="data ai">
+        <div class="project-header">
+          <span class="project-tag">Machine Learning</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>ml-from-numpy-to-llm</h2>
+        <p>Percorso pratico di machine learning in 95 script con teoria: da NumPy e pandas a Scikit-learn, reti neurali con TensorFlow/Keras, fino a RAG e agenti con LangChain.</p>
+        <div class="project-stack">
+          <span>Python</span><span>Scikit-learn</span><span>TensorFlow</span><span>LangChain</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/ml-from-numpy-to-llm" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="data">
+        <div class="project-header">
+          <span class="project-tag">Data cleaning</span>
+          <span class="project-year">2026</span>
+        </div>
+        <h2>pandas-amazon-sales-lab</h2>
+        <p>23 esercizi progressivi di pulizia e analisi dati su un dataset e-commerce reale (circa 129.000 righe), con output verificato e teoria applicata.</p>
+        <div class="project-stack">
+          <span>Python</span><span>pandas</span><span>Data cleaning</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Auticad/pandas-amazon-sales-lab" target="_blank" rel="noopener" class="proj-link">↗ GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pietro Cammise — Data &amp; BI Analyst · Java &amp; AI Developer</title>
+  <meta name="description" content="Pietro Cammise — Data &amp; BI Analyst e Java &amp; AI Developer. Power BI, SQL, Python, Java, Spring Boot, Spring AI, RAG.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="prompt">~/</span><span class="nav-name">pietro-cammise</span><span class="cursor-blink">▋</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">home</a></li>
+      <li><a href="about.html">about</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="skills.html">skills</a></li>
+      <li><a href="contact.html">contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  </nav>
+
+  <main class="hero-section">
+
+    <div class="hero-left">
+      <div class="badge">Aperto a nuove collaborazioni</div>
+
+      <h1 class="hero-title long">
+        <span class="line-1">Data &amp; BI Analyst</span>
+        <span class="line-2">Java &amp; AI Developer<span class="accent">.</span></span>
+      </h1>
+
+      <p class="hero-sub">
+        Unisco <span class="highlight">analisi dei dati</span>,
+        <span class="highlight">sviluppo Java</span> e
+        <span class="highlight">AI applicata</span>: Power BI e SQL per la reportistica,
+        Spring Boot per le applicazioni, Spring AI per assistenti con RAG e tool calling.
+        Obiettivo: aiutare i professionisti a usare l'AI per lavorare meglio — con rigore tecnico e zero hype.
+      </p>
+
+      <div class="hero-cta">
+        <a href="projects.html" class="btn-primary">Vedi Progetti</a>
+        <a href="contact.html" class="btn-secondary">Contattami</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-num" data-target="10">0</span>
+          <span class="stat-label">Progetti in vetrina</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="240">0</span>
+          <span class="stat-label">Ore corso Java &amp; AI</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="10" data-suffix="+">0</span>
+          <span class="stat-label">Anni nel retail</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">pietro@local · java + data</span>
+        </div>
+        <div class="terminal-body" id="terminal"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <section class="tools-strip">
+    <div class="tools-label">Stack & Tools</div>
+    <div class="tools-scroll">
+      <span>Java 21</span><span>Spring Boot</span><span>Spring AI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>MySQL</span><span>Power BI</span><span>Python</span><span>Docker</span><span>n8n</span><span>Claude Code</span>
+      <!-- duplicato per loop -->
+      <span>Java 21</span><span>Spring Boot</span><span>Spring AI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>MySQL</span><span>Power BI</span><span>Python</span><span>Docker</span><span>n8n</span><span>Claude Code</span>
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
