@@ -349,7 +349,10 @@ body {
 }
 .skill-bar-item { margin-bottom: 1.2rem; }
 .sb-header { display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 0.4rem; color: var(--text); }
-.sb-pct { color: var(--green); }
+.sb-header { gap: 0.75rem; }
+.sb-pct { color: var(--green); white-space: nowrap; text-align: right; }
+.skills-legend { max-width: 62rem; margin: 0 0 2rem; font-size: 0.85rem; line-height: 1.6; color: var(--text); }
+.skills-legend em { color: var(--green); font-style: normal; }
 .sb-track { height: 3px; background: var(--bg3); border-radius: 2px; overflow: hidden; }
 .sb-fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--green-dim), var(--green)); transition: width 1.2s cubic-bezier(0.4,0,0.2,1); }
 
