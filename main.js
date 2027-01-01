@@ -22,20 +22,24 @@ document.addEventListener('click', (e) => {
 
 // ===========================
 // TERMINAL ANIMATION (homepage)
-// Comandi tratti dai progetti pubblicati (retail-insight-api, retail-analytics, kpi-in-tasca)
+// Simulazione: esempi tratti dai progetti pubblicati (retail-analytics, kpi-in-tasca, retail-insight-api).
+// La misura DAX e' quella del modello semantico di retail-analytics-omnichannel.
 // ===========================
 const terminalLines = [
-  { type: 'cmd',     text: '$ ./mvnw verify' },
-  { type: 'comment', text: '# retail-insight-api: test unitari e di integrazione' },
-  { type: 'success', text: '✓ 177 test unitari · 47 di integrazione' },
-  { type: 'cmd',     text: '$ docker compose up -d' },
-  { type: 'success', text: '✓ backend · frontend · postgres (pgvector) avviati' },
+  { type: 'cmd',     text: '$ dax "Variazione % anno precedente"' },
+  { type: 'out',     text: 'DIVIDE ( [Fatturato] - [Fatturato anno precedente],' },
+  { type: 'out',     text: '\u00a0\u00a0[Fatturato anno precedente] )' },
+  { type: 'comment', text: '# retail-analytics: modello a stella per Power BI' },
+  { type: 'success', text: '✓ modello aggiornato ogni sera con n8n' },
   { type: 'cmd',     text: '$ assistente "fatturato LFL di novembre per negozio?"' },
   { type: 'comment', text: '# Spring AI · tool calling in sola lettura sui KPI' },
   { type: 'success', text: '✓ risposta con i dati calcolati dal backend' },
   { type: 'cmd',     text: '$ python pipeline/genera_snapshot.py' },
   { type: 'comment', text: '# kpi-in-tasca: MySQL -> file -> snapshot JSON' },
   { type: 'success', text: '✓ totali riconciliati a ogni passaggio' },
+  { type: 'cmd',     text: '$ ./mvnw verify' },
+  { type: 'comment', text: '# retail-insight-api: test unitari e di integrazione' },
+  { type: 'success', text: '✓ 177 test unitari · 47 di integrazione' },
   { type: 'cmd',     text: '$ _' },
 ];
 

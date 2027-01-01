@@ -177,6 +177,8 @@ body {
   padding: 1.2rem 1.4rem; font-size: 0.8rem; line-height: 1.9;
   min-height: 340px; color: var(--text); overflow: hidden;
 }
+/* altezza riservata: la finestra non cambia misura durante l'animazione */
+#terminal { min-height: 405px; }
 .t-line    { display: block; }
 .t-cmd     { color: var(--green); }
 .t-out     { color: var(--white); }
@@ -434,6 +436,7 @@ body {
   .cert-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 500px) {
+  #terminal { min-height: 650px; }
   .page-header h1 { font-size: clamp(1.4rem, 7.6vw, 2.5rem); }
 }
 
